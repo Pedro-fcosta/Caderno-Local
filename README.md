@@ -8,9 +8,8 @@
 
 ### Seu banco de questões. Seus concursos. Seus dados.
 
-**Caderno Local** é um projeto open source para criar e estudar bancos de questões personalizados para qualquer concurso, com foco em organização, desempenho, revisão de erros e liberdade sobre o próprio acervo.
+**Caderno Local** é um projeto com código publicamente disponível para criar e estudar bancos de questões personalizados para qualquer concurso, com foco em organização, desempenho, revisão de erros e liberdade sobre o próprio acervo.
 
-[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-044436?style=for-the-badge)](#-licença)
 [![Python](https://img.shields.io/badge/Python-3.x-044436?style=for-the-badge&logo=python&logoColor=white)](#-tecnologias)
 [![Flask](https://img.shields.io/badge/Flask-Web%20App-044436?style=for-the-badge&logo=flask&logoColor=white)](#-tecnologias)
 [![SQLite](https://img.shields.io/badge/SQLite-Local-044436?style=for-the-badge&logo=sqlite&logoColor=white)](#-tecnologias)
@@ -44,7 +43,7 @@ O projeto foi criado inicialmente para preparação em concursos técnicos, mas 
 
 ## 🖼️ Interface
 
-A barra lateral usa a assinatura branca completa, enquanto a página inicial mostra uma ilustração própria de caderno e o ícone do navegador usa o símbolo verde e amarelo. As capturas de tela da versão pública serão adicionadas quando o pacote de demonstração estiver pronto.
+A barra lateral usa a assinatura branca completa, enquanto a página inicial mostra uma ilustração própria de caderno e o ícone do navegador usa o símbolo verde e amarelo. As capturas abaixo ilustram a interface disponível no repositório.
 
 <div align="center">
   <img src="docs/screenshots/interface.png" alt="Interface do Caderno Local" width="900">
@@ -457,6 +456,16 @@ Depois, abra um **Pull Request** descrevendo a alteração.
 
 ---
 
+## Testes de integração
+
+Com as dependências instaladas, execute na raiz do projeto:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Os testes existentes usam um banco temporário e dados fictícios para verificar o fluxo de importação, estudo e histórico.
+
 ## 🐛 Encontrou um problema?
 
 Abra uma **Issue** informando:
@@ -496,14 +505,7 @@ Cada usuário é responsável pelo conteúdo importado e pelo uso adequado de qu
 
 ## 📜 Licença
 
-Este projeto é open source.
-
-<!--
-Defina a licença do projeto antes da publicação.
-Uma opção comum para projetos desse tipo é a MIT License.
--->
-
-**Licença:** a definir.
+O código está disponível para consulta. A licença de distribuição e reutilização ainda não foi definida; a disponibilidade pública, por si só, não constitui autorização de redistribuição.
 
 ---
 
